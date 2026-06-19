@@ -1,0 +1,5 @@
+export * from './DetailsContent'
+export * from './DetailsDate'
+export * from './DetailsHeader'
+export * from './DetailsProfile'
+export * from './DetailsTime'

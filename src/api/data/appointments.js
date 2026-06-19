@@ -1,0 +1,42 @@
+export const APPOINTMENTS = [
+  {
+    id: 1,
+    doctorId: 1,
+    date: "2026-06-19",
+    time: "09:00 AM",
+    type: "Consultation",
+    status: "upcoming",
+  },
+  {
+    id: 2,
+    doctorId: 4,
+    date: "2026-06-19",
+    time: "11:30 AM",
+    type: "Follow-up",
+    status: "upcoming",
+  },
+  {
+    id: 3,
+    doctorId: 2,
+    date: "2026-06-18",
+    time: "02:00 PM",
+    type: "Check-up",
+    status: "completed",
+  },
+  {
+    id: 4,
+    doctorId: 5,
+    date: "2026-06-17",
+    time: "04:30 PM",
+    type: "Consultation",
+    status: "completed",
+  },
+  {
+    id: 5,
+    doctorId: 3,
+    date: "2026-06-20",
+    time: "10:00 AM",
+    type: "Check-up",
+    status: "upcoming",
+  },
+];
